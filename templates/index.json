@@ -204,14 +204,14 @@
         "text_FmBMex": {
           "type": "text",
           "settings": {
-            "text": "<h2>ARAPU</h2>",
+            "text": "<h2>LIQUID EARTH</h2>",
             "text_style": "subtitle"
           }
         },
         "caption_xBJgtQ": {
           "type": "caption",
           "settings": {
-            "caption": "Arapu is a Romanian DJ and producer known for his deep, groove-driven approach to house and his strong connection to the European underground scene. Born in Romania, he began DJing at the age of 15 and developed a style rooted in long blends, hypnotic basslines, and subtle rhythmic tension.",
+            "caption": "The singular brand of house music that Taylor Freels produces as Liquid Earth is uniquely transatlantic, infusing the rhythmic sensibilities of London and Berlin with the sun-soaked serenity of his native California. Part '80s sleaze, part '90s deepness, part '00s wiggle, Freels makes dance music cocktails that pop like a twist of lime hitting seltzer. Melodic, crisp, and always refreshing, each track by the California-native is singularly recognizable as he refashions vintage sounds for the clubs of tomorrow.",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -233,7 +233,7 @@
         "button_Gw3kqU"
       ],
       "settings": {
-        "image": "shopify://shop_images/arapu_2645346d-4306-4a16-bbde-14ca44c06f0f.webp",
+        "image": "shopify://shop_images/0048483364_10.jpg",
         "height": "small",
         "desktop_image_width": "small",
         "layout": "image_first",
