@@ -336,36 +336,6 @@
     "multicolumn_7xzUm9": {
       "type": "multicolumn",
       "blocks": {
-        "column_7wXdBV": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/dubstep.webp",
-            "title": "November 24 - Long Play: Dubstep",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2578405"
-          }
-        },
-        "column_4efmiB": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/lenker.webp",
-            "title": "November 26 - Long Play: Adrianne Lenker",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2579258"
-          }
-        },
-        "column_t6WQTr": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/RHYTHM_PRESENTS_Arapu_FINAL_4BY5.jpg",
-            "title": "November 27 - Rhythm: Arapu",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2570904"
-          }
-        },
         "column_Ftwyhn": {
           "type": "column",
           "settings": {
@@ -375,13 +345,65 @@
             "link_label": "Tickets",
             "link": "https://ra.co/events/2589611"
           }
+        },
+        "column_dgjdPH": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/SZA.jpg",
+            "title": "December 3 - Long Play: SZA",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2591980"
+          }
+        },
+        "column_PpVhVN": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/Liquid_Earth.webp",
+            "title": "December 4 - Rhythm x Lucid: Liquid Earth",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2584384"
+          }
+        },
+        "column_tnGcNp": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/GhostCode.webp",
+            "title": "December 5 - Rhythm x Ghost Code: John Acquaviva",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2579350"
+          }
+        },
+        "column_3XrTb3": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/SADE.jpg",
+            "title": "December 6 - Long Play: Sade",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2592014"
+          }
+        },
+        "column_CdwgDg": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/CIEL_3.jpg",
+            "title": "December 11 - Ciel All Night",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2588766"
+          }
         }
       },
       "block_order": [
-        "column_7wXdBV",
-        "column_4efmiB",
-        "column_t6WQTr",
-        "column_Ftwyhn"
+        "column_Ftwyhn",
+        "column_dgjdPH",
+        "column_PpVhVN",
+        "column_tnGcNp",
+        "column_3XrTb3",
+        "column_CdwgDg"
       ],
       "settings": {
         "title": "",
