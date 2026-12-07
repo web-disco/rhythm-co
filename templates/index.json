@@ -204,14 +204,14 @@
         "text_FmBMex": {
           "type": "text",
           "settings": {
-            "text": "<h2>LIQUID EARTH</h2>",
+            "text": "<h2>CIEL</h2>",
             "text_style": "subtitle"
           }
         },
         "caption_xBJgtQ": {
           "type": "caption",
           "settings": {
-            "caption": "The singular brand of house music that Taylor Freels produces as Liquid Earth is uniquely transatlantic, infusing the rhythmic sensibilities of London and Berlin with the sun-soaked serenity of his native California. Part '80s sleaze, part '90s deepness, part '00s wiggle, Freels makes dance music cocktails that pop like a twist of lime hitting seltzer. Melodic, crisp, and always refreshing, each track by the California-native is singularly recognizable as he refashions vintage sounds for the clubs of tomorrow.",
+            "caption": "Ciel is a Xi’an-born and Toronto-based music producer, DJ, pianist, and radio programmer.Since throwing her first party in 2015 and putting out her stellar debut EP, Electrical Encounters, on Peach Discs two years later, the Xi’an, China-born and Toronto, Canada- based Ciel has blazed a path as one of the hardest-working and most innovative artists in electronic music.",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -233,7 +233,7 @@
         "button_Gw3kqU"
       ],
       "settings": {
-        "image": "shopify://shop_images/0048483364_10.jpg",
+        "image": "shopify://shop_images/cl-ca.webp",
         "height": "small",
         "desktop_image_width": "small",
         "layout": "image_first",
