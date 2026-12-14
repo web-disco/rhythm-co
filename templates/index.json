@@ -204,14 +204,14 @@
         "text_FmBMex": {
           "type": "text",
           "settings": {
-            "text": "<h2>CIEL</h2>",
+            "text": "<h2>SAMMY DEE</h2>",
             "text_style": "subtitle"
           }
         },
         "caption_xBJgtQ": {
           "type": "caption",
           "settings": {
-            "caption": "Ciel is a Xi’an-born and Toronto-based music producer, DJ, pianist, and radio programmer.Since throwing her first party in 2015 and putting out her stellar debut EP, Electrical Encounters, on Peach Discs two years later, the Xi’an, China-born and Toronto, Canada- based Ciel has blazed a path as one of the hardest-working and most innovative artists in electronic music.",
+            "caption": "Berlin-born DJ and producer is a longstanding figure in the minimal scene. With a career spanning more than three decades, he has played a key role in shaping the sound of minimal house and techno. A former resident of legendary clubs Tresor and Ostgut, Sammy is closely associated with the influential Perlon label, which he helped bring to international prominence through his longstanding collaboration with Zip in Pantytec. ",
             "text_style": "subtitle",
             "text_size": "medium"
           }
@@ -233,7 +233,7 @@
         "button_Gw3kqU"
       ],
       "settings": {
-        "image": "shopify://shop_images/cl-ca.webp",
+        "image": "shopify://shop_images/Sammy_Dee_2_by_Baraki_Style.jpg",
         "height": "small",
         "desktop_image_width": "small",
         "layout": "image_first",
