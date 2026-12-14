@@ -336,56 +336,6 @@
     "multicolumn_7xzUm9": {
       "type": "multicolumn",
       "blocks": {
-        "column_CdwgDg": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/140d0d19fa7d7cd1f13cd44a8d690135b7128bc5.webp",
-            "title": "December 8 - Long Play Screening: Sirat",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592232"
-          }
-        },
-        "column_3fyziJ": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/438b180f6a9d48a5d33c179b8508cd2e9cae8ef7.webp",
-            "title": "December 9 - Long Play: MGMT",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592239"
-          }
-        },
-        "column_8dqXy8": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/CIEL_3.jpg",
-            "title": "December 11 - Ciel All Night",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2588766"
-          }
-        },
-        "column_fQrA7M": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/831c8a4d346bf3f8425ce8b7472f1b7d69989bea.webp",
-            "title": "December 12 - Do You Wanna Funk?",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592945"
-          }
-        },
-        "column_crV9tt": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/18ba8be49b15fd93881edddef8fa8b3682fe9ad7.webp",
-            "title": "December 13 - Long Play: Bon Iver",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592027"
-          }
-        },
         "column_nfFRtt": {
           "type": "column",
           "settings": {
@@ -395,15 +345,65 @@
             "link_label": "Tickets",
             "link": "https://ra.co/events/2592242"
           }
+        },
+        "column_Y8XdE9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/fe704918f2023c706f9140fbf7419823e8f6507b.webp",
+            "title": "December 17 - Long Play: Mac Miller",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2592244"
+          }
+        },
+        "column_fjAMdb": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/8916b492ebaf596d3e3a3e3af8dffef961c4120e.webp",
+            "title": "December 18 - Rhythm x r.hythmik: Satoshi Tomiie",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2587335"
+          }
+        },
+        "column_nqTQ3t": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/a53287c6c74cc573fa18692b1c5c28c061ee0de2.webp",
+            "title": "December 19 - Rhythm Presents: Sammy Dee B2B Ohm Hourani",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2588756"
+          }
+        },
+        "column_FkbbH9": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1db6efd7f5c997127b20f00abf83355139459912.webp",
+            "title": "December 20 - Long Play: Fleetwood Mac",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2592246"
+          }
+        },
+        "column_GWMcpa": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/CLUB_CHECK-2.jpg",
+            "title": "December 22 - Rhythm Workshop Series: Club Check",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2607080"
+          }
         }
       },
       "block_order": [
-        "column_CdwgDg",
-        "column_3fyziJ",
-        "column_8dqXy8",
-        "column_fQrA7M",
-        "column_crV9tt",
-        "column_nfFRtt"
+        "column_nfFRtt",
+        "column_Y8XdE9",
+        "column_fjAMdb",
+        "column_nqTQ3t",
+        "column_FkbbH9",
+        "column_GWMcpa"
       ],
       "settings": {
         "title": "",
