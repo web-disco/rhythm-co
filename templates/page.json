@@ -336,56 +336,6 @@
     "multicolumn_7xzUm9": {
       "type": "multicolumn",
       "blocks": {
-        "column_nfFRtt": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/709b393cf685afa80a6ad002b4208c30499f4f45.webp",
-            "title": "December 16 - Long Play: Blood Orange",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592242"
-          }
-        },
-        "column_Y8XdE9": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/fe704918f2023c706f9140fbf7419823e8f6507b.webp",
-            "title": "December 17 - Long Play: Mac Miller",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592244"
-          }
-        },
-        "column_fjAMdb": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/8916b492ebaf596d3e3a3e3af8dffef961c4120e.webp",
-            "title": "December 18 - Rhythm x r.hythmik: Satoshi Tomiie",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2587335"
-          }
-        },
-        "column_nqTQ3t": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/a53287c6c74cc573fa18692b1c5c28c061ee0de2.webp",
-            "title": "December 19 - Rhythm Presents: Sammy Dee B2B Ohm Hourani",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2588756"
-          }
-        },
-        "column_FkbbH9": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/1db6efd7f5c997127b20f00abf83355139459912.webp",
-            "title": "December 20 - Long Play: Fleetwood Mac",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592246"
-          }
-        },
         "column_GWMcpa": {
           "type": "column",
           "settings": {
@@ -395,15 +345,43 @@
             "link_label": "Tickets",
             "link": "https://ra.co/events/2607080"
           }
+        },
+        "column_nU7rDT": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/d88fb3295dbe5f896909b38d32b1e5e91d967656.webp",
+            "title": "December 26 - Long Play: Bring Your Own Record",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2592250"
+          }
+        },
+        "column_pVnfTm": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/be21b104cf9cf72e5f2de7063d449655aebe2c93.webp",
+            "title": "December 27 - Rhythm Holiday Special",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2588770"
+          }
+        },
+        "column_Qw9R34": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1026bbf1a8f252fb052e08f3cf68e552d8f35e46.webp",
+            "title": "December 31 - Rhythm 24 Hour NYE",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2588934"
+          }
         }
       },
       "block_order": [
-        "column_nfFRtt",
-        "column_Y8XdE9",
-        "column_fjAMdb",
-        "column_nqTQ3t",
-        "column_FkbbH9",
-        "column_GWMcpa"
+        "column_GWMcpa",
+        "column_nU7rDT",
+        "column_pVnfTm",
+        "column_Qw9R34"
       ],
       "settings": {
         "title": "",
