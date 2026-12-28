@@ -336,36 +336,6 @@
     "multicolumn_7xzUm9": {
       "type": "multicolumn",
       "blocks": {
-        "column_GWMcpa": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/CLUB_CHECK-2.jpg",
-            "title": "December 22 - Rhythm Workshop Series: Club Check",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2607080"
-          }
-        },
-        "column_nU7rDT": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/d88fb3295dbe5f896909b38d32b1e5e91d967656.webp",
-            "title": "December 26 - Long Play: Bring Your Own Record",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2592250"
-          }
-        },
-        "column_pVnfTm": {
-          "type": "column",
-          "settings": {
-            "image": "shopify://shop_images/be21b104cf9cf72e5f2de7063d449655aebe2c93.webp",
-            "title": "December 27 - Rhythm Holiday Special",
-            "text": "",
-            "link_label": "Tickets",
-            "link": "https://ra.co/events/2588770"
-          }
-        },
         "column_Qw9R34": {
           "type": "column",
           "settings": {
@@ -375,13 +345,21 @@
             "link_label": "Tickets",
             "link": "https://ra.co/events/2588934"
           }
+        },
+        "column_8VyX4J": {
+          "type": "column",
+          "settings": {
+            "image": "shopify://shop_images/1c4cdaa40bf794b47040a6b10f657c9694dfebdb.webp",
+            "title": "January 17 - Sideways",
+            "text": "",
+            "link_label": "Tickets",
+            "link": "https://ra.co/events/2615351"
+          }
         }
       },
       "block_order": [
-        "column_GWMcpa",
-        "column_nU7rDT",
-        "column_pVnfTm",
-        "column_Qw9R34"
+        "column_Qw9R34",
+        "column_8VyX4J"
       ],
       "settings": {
         "title": "",
